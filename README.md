@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi" alt="FastAPI">
   <img src="https://img.shields.io/badge/Database-SQLite-003B57" alt="SQLite">
 </p>
+
 ---
 
 ## ✴︎ About
