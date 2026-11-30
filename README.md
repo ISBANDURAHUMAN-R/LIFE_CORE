@@ -1,8 +1,9 @@
+
+
+# ◈ LIFE_CORE // Neural Life Command OS
 <p align="center">
 <img src="assets/banner.png" alt="LIFE_CORE Banner" width="100%">
 </p>
-
-# ◈ LIFE_CORE // Neural Life Command OS
 
 
 
